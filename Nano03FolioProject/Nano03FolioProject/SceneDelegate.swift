@@ -4,7 +4,7 @@
 //
 //  Created by Lucas Dal Pra Brascher on 29/09/25.
 //
-
+import Inject
 import UIKit
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
@@ -18,9 +18,9 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         window = UIWindow(windowScene: windowScene)
         
         // Configurar o root view controller como CustomTabBarController
-        let rootViewController = HomeViewController()
-        let navigationController = UINavigationController(rootViewController: rootViewController)
-        window?.rootViewController = navigationController
+        let rootViewController = Inject.ViewControllerHost(HomeViewController())
+//        let navigationController = UINavigationController(rootViewController: rootViewController)
+        window?.rootViewController = rootViewController
         window?.makeKeyAndVisible()
     }
 

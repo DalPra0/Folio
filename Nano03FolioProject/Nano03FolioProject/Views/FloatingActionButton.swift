@@ -27,7 +27,7 @@ class FloatingActionButton: UIButton {
     private func setupButton() {
         var config = UIButton.Configuration.plain()
         
-        config.title = "Adicionar chá"
+        config.title = "bosta liquida"
         config.baseForegroundColor = .black
         
         if let plantImage = UIImage(named: "plantinhaBotaoAdicionar") {
